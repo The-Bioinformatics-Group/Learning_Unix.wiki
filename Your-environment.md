@@ -1,4 +1,4 @@
-A number of variables such as the name of your home directory, your username and the default text editor to use are stored in something called environmental variables. To view these variables you use the command `env`.
+A number of variables such as the name of your home directory, your username and default text editor are stored in something called environmental variables. To view these variables you use the command `env`.
 
 ```bash
 [mtop@albiorix ~]$ env
