@@ -1,4 +1,4 @@
-A number of variables such as the name of your home directory, your username and the default text editor to use are stored in something called environmental variables on a Unix computer. To view these variables you use the command `env`.
+A number of variables such as the name of your home directory, your username and the default text editor to use are stored in something called environmental variables. To view these variables you use the command `env`.
 
 ```bash
 [mtop@albiorix ~]$ env
@@ -24,4 +24,23 @@ Here we see, for example, that my username is `mtop` and the computer I'm loged 
 [mtop@albiorix ~]$
 ```
 
-`SHELL` is the name of the environmental variable, and `$SHELL` 
+`SHELL` is the name of the environmental variable, and `$SHELL` represents the value of that variable. Try for example to type `echo SHELL` and see what happens.
+
+Now we now how to view our environmental variables and the next step is to add new once. Let's say we want to store the current time and date in a variable and use it later on. We can call the variable `NOW`and first let's make sure it does not already exists:
+
+```bash
+[mtop@albiorix ~]$ echo $NOW
+
+[mtop@albiorix ~]$
+```
+Great. This variable name is free which is indicated by `echo` that only returns an empty line. Next we'll store the current time and date in `NOW`:
+
+```bash
+[mtop@albiorix ~]$ export NOW=`date`
+[mtop@albiorix ~]$ echo $NOW
+Thu Oct 22 22:08:02 CEST 2015
+[mtop@albiorix ~]$
+```
+
+Make sure you find the character \` (which is different from \´and \') on your keyboard. Here, `date` is enclosed by \` characters which indicates that the output from the program should be stored in the variable `NOW`. Compare this to just typing `export NOW=date`. What is the output of `echo $NOW`? Don't forget to reset the variable the current time and date afterwards with the command ```export NOW=`date````.
+
