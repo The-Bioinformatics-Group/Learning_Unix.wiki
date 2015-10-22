@@ -1,1 +1,1 @@
-Welcome to the Learning UNIX wiki!
+Welcome to the Learning Unix wiki!
