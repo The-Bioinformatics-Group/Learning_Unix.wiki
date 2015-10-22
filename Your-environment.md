@@ -26,7 +26,7 @@ Here we see, for example, that my username is `mtop` and the computer I'm loged 
 
 `SHELL` is the name of the environmental variable, and `$SHELL` represents the value of that variable. Try for example to type `echo SHELL` and see what happens.
 
-Now we now how to view our environmental variables and the next step is to add new once. Let's say we want to store the current time and date in a variable and use it later on. We can call the variable `NOW`and first let's make sure it does not already exists:
+Now we know how to view our environmental variables and the next step is to add new once. Let's say we want to store the current time and date in a variable and use it later on. We can call the variable `NOW`and first let's make sure it does not already exists:
 
 ```bash
 [mtop@albiorix ~]$ echo $NOW
