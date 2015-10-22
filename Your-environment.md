@@ -44,3 +44,10 @@ Thu Oct 22 22:08:02 CEST 2015
 
 Make sure you find the character \` (which is different from \´and \') on your keyboard. Here, `date` is enclosed by \` characters which indicates that the output from the program should be stored in the variable `NOW`. Compare this to just typing `export NOW=date`. What is the output of `echo $NOW`? Don't forget to reset the variable the current time and date afterwards with the command ```export NOW=`date````.
 
+Let's wrap things up and put our new variable to use in as small (but silly) oneliner.
+
+```bash
+[mtop@albiorix ~]$ echo "The exercise started on $NOW and finished on `date`"
+The exercise started on Thu Oct 22 22:21:54 CEST 2015 and finished on Thu Oct 22 22:27:04 CEST 2015
+[mtop@albiorix ~]$
+```
