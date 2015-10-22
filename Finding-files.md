@@ -35,6 +35,8 @@ In this example we're looking for the text editor `VIM` and found both the binar
 [mtop@albiorix ~]$
 ```
 
+OK, so when typing `vim` in the shell it is the version of the program installed in `/usr/local/bin` that will be executed.
+
 # Finding files
 Finding a particular file in a subdirectory is just as easy as finding a program. In your home directory, do this:
 
