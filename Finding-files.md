@@ -42,14 +42,14 @@ OK, so when typing `vim` in the shell it is the version of the program installed
 Finding regular files and directories is just as easy as finding a program. Move over to the directory `/usr/local/files` to see if there are any PDF files located there. 
 
 ```bash
-[phylo13@albiorix ~]$ cd /usr/local/files/
-[phylo13@albiorix files]$ 
+[mtop@albiorix ~]$ cd /usr/local/files/
+[mtop@albiorix files]$ 
 ```
 
-Notice how the prompt (`[phylo13@albiorix ~]$`) changed to indicate that you moved from your home directory `~` to a directory called `files`. Now, search for PDF files like this:
+Notice how the prompt (`[mtop@albiorix ~]$`) changed to indicate that you moved from your home directory `~` to a directory called `files`. Now, search for PDF files like this:
 
 ```bash
-[phylo13@albiorix files]$ find -name *.pdf
+[mtop@albiorix files]$ find -name *.pdf
 ./Albiorix/Using_Albiorix_v.3.pdf
 ./species_trees_phylogenetics/Edwards_material/Proofs_Castillo_etal_BEST_Knowles_book.pdf
 ./species_trees_phylogenetics/Edwards_material/Using_Albiorix_v.2.pdf
@@ -88,13 +88,13 @@ Note how we used the string `*.pdf` to indicate "files of any name that ends wit
 You can have a look at one of the files like this:
 
 ```bash
-[phylo13@albiorix files]$ gnome-open Albiorix/Using_Albiorix_v.3.pdf
+[mtop@albiorix files]$ gnome-open Albiorix/Using_Albiorix_v.3.pdf
 ```
 
 In bioinformatics you'll often create very many, and very large files. These files may cause problems by filling up your filesystem and increasing you backup costs, so it is a good idea to keep an eye on them so that you can compress them or simply remove them after an analysis is finished. You can find files that are larger then, say, 100M like this ...
 
 ```bash
-[phylo13@albiorix files]$ find -size +100M
+[mtop@albiorix files]$ find -size +100M
 ./outlier_practical/salto_RAD.tgz
 ./step2_done.zip
 ./MothurDBs/silva.bacteria/silva.bacteria.pcr.fasta
@@ -109,15 +109,15 @@ In bioinformatics you'll often create very many, and very large files. These fil
 ./qiime/1_fastq-join_joined/fastqjoin.join_barcodes.fastq
 ./qiime/1_fastq-join_joined/fastqjoin.un2.fastq
 ./sample_files_scripts.zip
-[phylo13@albiorix files]$ 
+[mtop@albiorix files]$ 
 ```
 
 ... and you'll find empty files like this:
 
 ```bash
-[phylo13@albiorix files]$ find -empty
+[mtop@albiorix files]$ find -empty
 ./empty_file.txt
-[phylo13@albiorix files]$ 
+[mtop@albiorix files]$ 
 ```
 
 You can read more about the find command [here.](https://www.linux.com/learn/tutorials/316404-10-tips-for-using-gnu-find)
@@ -126,13 +126,13 @@ You can read more about the find command [here.](https://www.linux.com/learn/tut
 The find command can sometimes be a bit slow if you for example are searching directories with lots of files. There is a (sometimes) faster way of finding files called `locate`. The computer will on a regular basis go over all the files on the system and store their location in a database. Searching this database is much faster then searching the whole filesystem for a particular file. Here we try to locate a file called "beagle_optimiser":
 
 ```bash
-[phylo13@albiorix files]$ locate beagle_optimiser
+[mtop@albiorix files]$ locate beagle_optimiser
 /state/partition1/home/local/bin/beagle_optimiser
 /state/partition1/home/local/git/beagle_optimiser
 /state/partition1/home/local/git/beagle_optimiser/.git
 /state/partition1/home/local/git/beagle_optimiser/README
 /state/partition1/home/local/git/beagle_optimiser/beagle_optimiser
-[phylo13@albiorix files]$
+[mtop@albiorix files]$
 ```
 
 Note how it also found the files `.git` and `README`. The reason for that is that they have the word "beagle_optimiser" in their path. The downside with the `locate` command is that it may take some time before a file is incorporated in the database, making this command less useful for newly created files. 
