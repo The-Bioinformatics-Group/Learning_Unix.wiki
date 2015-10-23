@@ -1,9 +1,8 @@
-# [Work in progress]
-Sometimes you might wonder where a particular program is installed on the computer. Wouldn't it be great if there where a command that could **locate** any program on the system? Or something that could **find** a particular file in a subdirectory? You're in luck, there are actually programs that can do these things and in this exercise you will learn how to find fils, directories and programs. 
+Sometimes you might wonder where a particular program is installed on the computer. Wouldn't it be great if there where a command that could **locate** any program on the system? Or something that could **find** a particular file in a subdirectory? You're in luck, there are actually programs that can do these things and in this exercise you will learn how to find programs, files and directories. 
 
 
 # Finding programs
-When you type a command in your shell, the computer will start looking for a program with that name in the directories stored in the `PATH` variable (your path, for short). Return to the exercise about [your environment](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Your-environment) if you need to refresh your memory on environmental variables. While we are at it, let's have a look at what the `PATH` variable have in store:
+When you type a command in your shell, the computer will start looking for a program with that name in the directories stored in the `PATH` variable (the path for short). Return to the exercise about [your environment](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Your-environment) if you need to refresh your memory on environmental variables. While we are at it, let's have a look at what the `PATH` variable have in store:
 
 ```bash
 [mtop@albiorix ~]$ echo $PATH
@@ -18,6 +17,8 @@ The output is a list of directories separated by colons (:). The computer will s
 -bash: hello: command not found
 [mtop@albiorix ~]$ 
 ```
+
+This means that there is no program called `hello` located in any of the directories in the path. Such a program might be located somewhere else, but you shell can't find it right now.
 
 Sometimes a program is installed in many different locations in your path. You can find then using the command `whereis`:
 
@@ -38,19 +39,100 @@ In this example we're looking for the text editor `VIM` and found both the binar
 OK, so when typing `vim` in the shell it is the version of the program installed in `/usr/local/bin` that will be executed.
 
 # Finding files
-Finding a particular file in a subdirectory is just as easy as finding a program. In your home directory, do this:
+Finding regular files and directories is just as easy as finding a program. Move over to the directory `/usr/local/files` to see if there are any PDF files located there. 
 
+```bash
+[phylo13@albiorix ~]$ cd /usr/local/files/
+[phylo13@albiorix files]$ 
+```
 
-#####
-find -size 100k
-https://www.linux.com/learn/tutorials/316404-10-tips-for-using-gnu-find
-#####
+Notice how the prompt (`[phylo13@albiorix ~]$`) changed to indicate that you moved from your home directory `~` to a directory called `files`. Now, search for PDF files like this:
 
- 
+```bash
+[phylo13@albiorix files]$ find -name *.pdf
+./Albiorix/Using_Albiorix_v.3.pdf
+./species_trees_phylogenetics/Edwards_material/Proofs_Castillo_etal_BEST_Knowles_book.pdf
+./species_trees_phylogenetics/Edwards_material/Using_Albiorix_v.2.pdf
+./species_trees_phylogenetics/Edwards_material/Edwards_species_tree_labs_2014.pdf
+./species_trees_phylogenetics/Polyploidy.pdf
+./species_trees_phylogenetics/Degnan_material/DegnanHybrid.pdf
+./species_trees_phylogenetics/Degnan_material/DegnanPopStructure.pdf
+./species_trees_phylogenetics/Sagitov.pdf
+./species_trees_phylogenetics/DISSECT/MSCSD.pdf
+./species_trees_phylogenetics/DISSECT/DISSECT_tutorial.pdf
+./species_trees_phylogenetics/DISSECT/Oxelman2014.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/oMHpiwkZf2lYAi1xbcUrEjpDtyRPp7_legend.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/280ZPmBAfOXPxfgoLDymAZU74p17Cb.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/nRCHSnqqqIXTZDWQlpRhuWHEfphjSq.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/PkgLOci6JrOxcKggjzebXyrrWfE8aR_legend.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/9hZk4E7fqd7mjryMjGoXkW7ju2DzIL.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/0TFaGMEZ14PpufbOpX4LpgtL1WFNaT_legend.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/yIrD4s6d2iuWlIMF5x50SKZbrQD1c1_legend.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/8DiJXXgTnQhEO8lbnEcTF7OfRz5d4U.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/ieM2igrfMQndi9anoPhpBT155Kheaw_legend.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/uNMBfZN00jWRJJBZnHTazIWpiGsufR_legend.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/oiKz5tDx4qix9hqppOiYIo2lBF1IDi_legend.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/rlDUdJ9OHZCwWg0QrCA4UzmKOI47tO.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/sot54ZOKZ8EJ4eIOA480lMGl2qr5f5_legend.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/z4MgL00dt1PkItiNz07rrG1xfzz6wl.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/JONXjtpqkkWf0uZdizMajkq06g07cL.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/pNh9HyiibMaWlHOzfK7QnmY2BXZ9n3.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/7IYRj6MR56qnG0c9KROJKupdtZlilC_legend.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/PHWpfrj9C7FpTULRZpHcKxdURmXZsN.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/TfAGdjXzIu62Sz1idOzPnkNgoyyPjE.pdf
+./qiime/5_taxa/taxa_summary_plots/charts/DAYRtL7j0L40hjjr6jGnwfRE1yGFYG_legend.pdf
+```
 
-### Commands that will be used
-`whereis <program>` Will give you a list of locations for a particular program.
+Note how we used the string `*.pdf` to indicate "files of any name that ends with .pdf". The character \* is a [wildcard character](https://en.wikipedia.org/wiki/Wildcard_character) that here represents "any number of any type of character". Each line contains the path to a PDF files in this directory (or a subdirectory). Also note that each path begins with the character `.`. This character has a special meaning in Unix and here represents the current working directory (e.g. `/usr/local/files`). 
 
-`locate <program, file or directory>` Usually gives a lot of output since it lists all files in directories with matching names.
+You can have a look at one of the files like this:
 
-`find -name <filename>` Finds files with the right name in subdirectories of your working directory.
+```bash
+[phylo13@albiorix files]$ gnome-open Albiorix/Using_Albiorix_v.3.pdf
+```
+
+In bioinformatics you'll often create very many, and very large files. These files may cause problems by filling up your filesystem and increasing you backup costs, so it is a good idea to keep an eye on them so that you can compress them or simply remove them after an analysis is finished. You can find files that are larger then, say, 100M like this ...
+
+```bash
+[phylo13@albiorix files]$ find -size +100M
+./outlier_practical/salto_RAD.tgz
+./step2_done.zip
+./MothurDBs/silva.bacteria/silva.bacteria.pcr.fasta
+./MothurDBs/silva.bacteria/silva.bacteria.fasta
+./qiime/3_split_libraries/seqs.qual
+./qiime/3_split_libraries/seqs.fna
+./qiime/0_raw_data/OSDJUNDec2012_R1.fastq.gz
+./qiime/0_raw_data/OSDJUNDec2012_R2.fastq.gz
+./qiime/0_raw_data/OSDJUNDec2012_bar.fastq.gz
+./qiime/1_fastq-join_joined/fastqjoin.un1.fastq
+./qiime/1_fastq-join_joined/fastqjoin.join.fastq
+./qiime/1_fastq-join_joined/fastqjoin.join_barcodes.fastq
+./qiime/1_fastq-join_joined/fastqjoin.un2.fastq
+./sample_files_scripts.zip
+[phylo13@albiorix files]$ 
+```
+
+... and you'll find empty files like this:
+
+```bash
+[phylo13@albiorix files]$ find -empty
+./empty_file.txt
+[phylo13@albiorix files]$ 
+```
+
+You can read more about the find command [here.](https://www.linux.com/learn/tutorials/316404-10-tips-for-using-gnu-find)
+
+# Find things fast
+The find command can sometimes be a bit slow if you for example are searching directories with lots of files. There is a (sometimes) faster way of finding files called `locate`. The computer will on a regular basis go over all the files on the system and store their location in a database. Searching this database is much faster then searching the whole filesystem for a particular file. Here we try to locate a file called "beagle_optimiser":
+
+```bash
+[phylo13@albiorix files]$ locate beagle_optimiser
+/state/partition1/home/local/bin/beagle_optimiser
+/state/partition1/home/local/git/beagle_optimiser
+/state/partition1/home/local/git/beagle_optimiser/.git
+/state/partition1/home/local/git/beagle_optimiser/README
+/state/partition1/home/local/git/beagle_optimiser/beagle_optimiser
+[phylo13@albiorix files]$
+```
+
+Note how it also found the files `.git` and `README`. The reason for that is that they have the word "beagle_optimiser" in their path. The downside with the `locate` command is that it may take some time before a file is incorporated in the database, making this command less useful for newly created files. 
