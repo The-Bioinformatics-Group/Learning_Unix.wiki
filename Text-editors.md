@@ -1,12 +1,13 @@
 # [Work in progress]
 
-Next to the shell, a good text editor is the most important program used in bioinformatics. There are a wide range of text editors available and they can broadly be divided in two groups depending on their interface. GUI editors (Graphical User Interface) have the advantage of dropdown menus but can be difficult to work with on remote servers where they can get sluggish due to network limitations. CLI editors (Command Line Interface) on the other hand don't have this problem and also has the advantage of being available compute nodes of computer clusters, where you will be spending a lot of your time if you envision a career in bioinformatics. 
+Next to the shell, a good text editor is the most important program used in bioinformatics. There are a wide range of text editors available and they can broadly be divided in two groups depending on their interface. GUI editors (Graphical User Interface) have the advantage of drop down menus and point and click interactions but can be difficult to work with on remote servers where they can get sluggish due to network limitations. CLI editors (Command Line Interface) on the other hand don't have this problem and also has the advantage of being available on compute nodes of computer clusters, where you will be spending a lot of your time if you envision a career in bioinformatics. 
 
+![learning curve](http://dab1nmslvvntp.cloudfront.net/wp-content/uploads/2014/07/1406858633text_editors.jpg)
 
 # GUI text editors
 
 ## gedit
-One popular GUI editor that is available on many different operating systems is `gedit` that is part of the [Gnome desktop environment](https://www.gnome.org/). You can test this editor by typing the following in your shell:
+One popular GUI editor that is available on many different operating systems is `gedit` that is part of the [Gnome desktop environment](https://www.gnome.org/). This editor is a good first GUI editor to learn. You can test this editor by typing the following in your shell:
 
 ```bash
 [mtop@albiorix ~]$ gedit &
@@ -19,8 +20,18 @@ And this is what you'll see.
 ![gedit text editor](https://raw.githubusercontent.com/The-Bioinformatics-Group/Learning_Unix/master/Images/gedit.png)
 
 ## gvim
+This is the GUI version of the powerful text editor VIM (VI improved) that has a large dedicated user community. This means that there are an enormous amount of extensions available and the program is actively developed with new versions released regularly. As shown above, the learning curve may seem steep to begin with but learning the absolute basics to get started is not that difficult.
+
+```bash
+[mtop@albiorix ~]$ gvim &
+[1] 22901
+[mtop@albiorix ~]$ 
+``` 
+
 ![gvim](https://raw.githubusercontent.com/The-Bioinformatics-Group/Learning_Unix/master/Images/gvim.png)
 
 # CLI text editors
+Even if you prefer to work in a GIU editor for the most of your work, you will sometimes find yourself in a situation where you have to use a CLI text editor. The reason can for example be that the computer you are working on does not allow graphical programs to run or that your network connection is not fast enough. Hence, learning at least one CLI editor will be essential for your work.
 
-![learning curve](http://dab1nmslvvntp.cloudfront.net/wp-content/uploads/2014/07/1406858633text_editors.jpg)
+## nano
+This editor 
