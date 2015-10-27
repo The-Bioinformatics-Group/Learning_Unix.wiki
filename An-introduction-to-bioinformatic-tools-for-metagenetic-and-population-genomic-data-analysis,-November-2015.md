@@ -2,6 +2,8 @@
 1. [Your environment](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Your-environment)
 1. [Finding files](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Finding-files)
 2. [File permissions](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/File-permissions)
+1. [Handling large text files](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Viewing-and-modifying-large-text-files-(head,-tail,-cat-and-grep))
+1. [More exercises with fastq files](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/More-bash-exercises-with-fastq-files)
 1. [Bash scripting I](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Bash-scripting-I)
 1. [Bash scripting II](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Bash-scripting-II)
 1. [Bash scripting III](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Bash-scripting-III)
