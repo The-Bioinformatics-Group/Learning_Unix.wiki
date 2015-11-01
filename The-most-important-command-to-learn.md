@@ -4,7 +4,7 @@ The most importand program you will ever use is the `man` command. It will show 
 [mtop@albiorix ~]$ man ssh
 ```
 
-which will tell you everythign you whant to know about how `ssh` works (such as syntax for using the program, options a.k.a "flags" etc.). To learn more about the `man`command, try this:
+which will tell you everything you want to know about how `ssh` works (such as syntax for using the program, options a.k.a "flags" etc.). To learn more about the `man`command, try this:
 
 ```bash
 [mtop@albiorix ~]$ man man
