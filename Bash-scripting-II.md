@@ -64,5 +64,5 @@ Hello mtop
 [mtop@albiorix ~]$ 
 ``` 
 
-Do you remember how the shell stors your username? If not, have a look [here](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Your-environment) again before you continue.
+Do you remember how the shell stores your username? If not, have a look [here](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Your-environment) again before you continue.
  
