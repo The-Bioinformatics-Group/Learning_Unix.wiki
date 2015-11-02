@@ -4,6 +4,8 @@ Downloading files from a location on the web can be done using the `wget` comman
 
 `wget --no-check-certificate https://github.com/DeWitP/pipelines_2015/raw/master/RNA-Seq_materials/data/FILENAME.fastq.gz`
 
+(Replace "FILENAME" with the name of any of the fastq files in the repository, doesn't matter which one).
+
 Then unzip the compressed file with the program gzip by typing 
 
 `gunzip FILENAME.fastq.gz`
