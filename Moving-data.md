@@ -1,4 +1,4 @@
-Moving or copying files on a local machine or betweene remote servers is a skill well worth practicing.
+Moving or copying files on a local machine or between remote servers is a skill well worth practicing.
 
 Most programs for copying files uses the following syntax:
 
