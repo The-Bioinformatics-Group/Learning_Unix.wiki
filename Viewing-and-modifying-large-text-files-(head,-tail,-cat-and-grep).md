@@ -7,7 +7,9 @@ Start by downloading a sample fastq file like this:
 
 Then unzip the compressed file with the program gzip by typing 
 
-`gunzip FILENAME.fastq.gz`
+```bash
+[pierre@albiorix ~]$ gunzip FILENAME.fastq.gz
+```
 
 Use `less` to view a fastq file. You can move down through the file with space, and quit back to the Terminal with `q`.
 
@@ -24,13 +26,17 @@ Open the new file in less with `less tail50.txt`
 
 One of the most useful commands in the Terminal is `grep`. This command searches through a text for lines matching a given argument and prints out only the lines that contain the argument. Try using `grep` to pull out any read that contains the sequence ATTCC from a fastq file:
 
-`grep ATTCC [filename]` 
+```bash
+[pierre@albiorix ~]$ grep ATTCC [filename]
+``` 
 
 Used in combination with other commands, `grep` can do almost anything. To combine commands, we can use the “pipe”, `|`. It takes the output from one command and feeds it into another command. 
 
 Try using tail in combination with grep like this: 
 
-`tail –n 50 [filename] | grep @`
+```bash
+[pierre@albiorix ~]$ tail –n 50 [filename] | grep "@"
+```
 
 This will print only the lines containing an @ symbol, i.e. the identifier lines, out of the last 50 lines of a file.
 
