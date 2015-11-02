@@ -1,10 +1,9 @@
 To view what fastq files look like, we can open part of them in a Text Editor. As fastq files are quite big, we can open just a part of the file using the editors `less` or `nano`. 
-Start by downloading a sample fastq file from [here](https://github.com/DeWitP/pipelines_2015/tree/master/RNA-Seq_materials/data).
-Downloading files from a location on the web can be done using the `wget` command:
+Start by downloading a sample fastq file like this:
 
-`wget --no-check-certificate https://github.com/DeWitP/pipelines_2015/raw/master/RNA-Seq_materials/data/FILENAME.fastq.gz`
-
-(Replace "FILENAME" with the name of any of the fastq files in the repository, doesn't matter which one).
+```bash
+[pierre@albiorix ~]$ wget --no-check-certificate https://github.com/DeWitP/pipelines_2015/raw/master/RNA-Seq_materials/data/FR32_ATCACG_before.fastq.gz
+```
 
 Then unzip the compressed file with the program gzip by typing 
 
