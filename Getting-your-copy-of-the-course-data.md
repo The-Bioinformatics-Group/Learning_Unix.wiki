@@ -72,3 +72,9 @@ OSDJunDec2012Map_corrected.txt
 ```
 
 The file transfer will take some time so you can now continue with the rest of the exercises. Make sure you return to your `rsync` process to check the progress. When it has finished, **make sure** you run the command `rsync -hav /state/partition2/quiim_data/ .` again to confirm that all files have been copied correctly.
+
+Another way to download data that is stored in an online repository, such as Github, is to "clone" the repository in a local folder. 
+The data that we will use Tuesday-Thursday is stored on github,at https://github.com/DeWitP/pipelines_2015 
+You can clone this whole repository by (while located in your personal user folder, typing:
+
+`git clone git@github.com:DeWitP/pipelines_2015.git`
