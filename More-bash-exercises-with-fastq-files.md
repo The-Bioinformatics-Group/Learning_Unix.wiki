@@ -4,6 +4,8 @@ Using `grep` in combination with other commands can be a very powerful tool. Bel
 
 Use `cat` piped together with `grep` to pull out all the identifier lines from the files FR32_ATCACG_before.fastq and FR82_GGCTAC_after.fastq and redirect them into a new file called “identifiers_combined.txt”
 
+(The fastq files can be found [here](https://github.com/DeWitP/pipelines_2015/tree/master/RNA-Seq_materials/data). Download them using `wget`, then unpack them using `gunzip`)
+
 
 ### 2. After this, try to pull out all of the identifiers belonging to sample FR32 from identifiers_combined.txt, using the barcode sequence at the end of the identifier.
 
