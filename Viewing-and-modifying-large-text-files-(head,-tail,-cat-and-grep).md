@@ -1,4 +1,7 @@
-To view what fastq files look like, we can open part of them in a Text Editor. As the fastq files are quite big, we can open just a part of the file using the editors `less` or `nano`. 
+To view what fastq files look like, we can open part of them in a Text Editor. As fastq files are quite big, we can open just a part of the file using the editors `less` or `nano`. 
+Start by downloading a sample fastq file from [here](https://github.com/DeWitP/pipelines_2015/tree/master/RNA-Seq_materials/data).
+
+Then unzip the compressed file with the program gzip by typing `gunzip FILENAME.fastq.gz`
 
 Use `less` to view a fastq file. You can move down through the file with space, and quit back to the Terminal with `q`.
 
