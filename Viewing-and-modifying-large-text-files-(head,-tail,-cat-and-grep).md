@@ -8,7 +8,7 @@ Start by downloading a sample fastq file like this:
 Then unzip the compressed file with the program gzip by typing 
 
 ```bash
-[pierre@albiorix ~]$ gunzip FILENAME.fastq.gz
+[pierre@albiorix ~]$ gunzip FR32_ATCACG_before.fastq.gz
 ```
 
 Use `less` to view a fastq file. You can move down through the file with space, and quit back to the Terminal with `q`.
@@ -27,7 +27,7 @@ Open the new file in less with `less tail50.txt`
 One of the most useful commands in the Terminal is `grep`. This command searches through a text for lines matching a given argument and prints out only the lines that contain the argument. Try using `grep` to pull out any read that contains the sequence ATTCC from a fastq file:
 
 ```bash
-[pierre@albiorix ~]$ grep ATTCC [filename]
+[pierre@albiorix ~]$ grep "ATTCC" FR32_ATCACG_before.fastq
 ``` 
 
 Used in combination with other commands, `grep` can do almost anything. To combine commands, we can use the “pipe”, `|`. It takes the output from one command and feeds it into another command. 
@@ -35,7 +35,7 @@ Used in combination with other commands, `grep` can do almost anything. To combi
 Try using tail in combination with grep like this: 
 
 ```bash
-[pierre@albiorix ~]$ tail –n 50 [filename] | grep "@"
+[pierre@albiorix ~]$ tail –n 50 FR32_ATCACG_before.fastq | grep "@"
 ```
 
 This will print only the lines containing an @ symbol, i.e. the identifier lines, out of the last 50 lines of a file.
