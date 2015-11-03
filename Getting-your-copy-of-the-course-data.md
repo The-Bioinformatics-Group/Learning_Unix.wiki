@@ -61,7 +61,7 @@ Create a directory for your analyses and move into it:
 Now, start copying the files using `rsync`:
 
 ```bash
-[mtop@compute-0-8 mtop]$ time rsync -hav /state/partition2/quiim_data/ .
+[mtop@compute-0-8 mtop]$ rsync -hav /state/partition2/quiim_data/ .
 sending incremental file list
 ./
 OSDJunDec2012Map.txt
