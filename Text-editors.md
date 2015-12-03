@@ -20,7 +20,7 @@ And this is what you'll see.
 ![gedit text editor](https://raw.githubusercontent.com/The-Bioinformatics-Group/Learning_Unix/master/Images/gedit.png)
 
 ## gvim
-This is the GUI version of the powerful text editor VIM (VI improved) that has a large dedicated user community. This means that there are an enormous amount of extensions available and the program is actively developed with new versions released regularly. As shown above, the learning curve may seem steep to begin with but learning the absolute basics to get started is not that difficult.
+This is the GUI version of the powerful text editor VIM (VI Improved) that has a large dedicated user community. This means that there are an enormous amount of extensions available and the program is actively developed with new versions released regularly. As shown above, the learning curve may seem steep to begin with but learning the absolute basics to get started is not that difficult.
 
 ```bash
 [mtop@albiorix ~]$ gvim &
