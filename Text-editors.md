@@ -34,4 +34,6 @@ This is the GUI version of the powerful text editor VIM (VI Improved) that has a
 Even if you prefer to work in a GIU editor for the most of your work, you will sometimes find yourself in a situation where you have to use a CLI text editor. The reason can for example be that the computer you are working on does not allow graphical programs to run or that your network connection is not fast enough. Hence, learning at least one CLI editor will be essential for your work.
 
 ## nano
-This editor 
+This editor is almost always available on Unix-like systems and is therefore a good first tet editor. If you don't already have a favorit text editor that you use then I recommend that you use `nano` for the exercises in this course.
+
+
