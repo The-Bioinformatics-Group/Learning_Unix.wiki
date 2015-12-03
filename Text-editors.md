@@ -1,5 +1,3 @@
-# [Work in progress]
-
 Next to the shell, a good text editor is the most important program used in bioinformatics. There are a wide range of text editors available and they can broadly be divided in two groups depending on their interface. GUI editors (Graphical User Interface) have the advantage of drop down menus and point and click interactions but can be difficult to work with on remote servers where they can get sluggish due to network limitations. CLI editors (Command Line Interface) on the other hand don't have this problem and also has the advantage of being available on compute nodes of computer clusters, where you will be spending a lot of your time if you envision a career in bioinformatics. 
 
 ![learning curve](http://dab1nmslvvntp.cloudfront.net/wp-content/uploads/2014/07/1406858633text_editors.jpg)
