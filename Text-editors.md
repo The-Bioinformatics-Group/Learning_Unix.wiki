@@ -36,4 +36,50 @@ Even if you prefer to work in a GIU editor for the most of your work, you will s
 ## nano
 This editor is almost always available on Unix-like systems and is therefore a good first tet editor. If you don't already have a favorit text editor that you use then I recommend that you use `nano` for the exercises in this course.
 
+You start the program by typing `nano` and optionally giving it the name of the file you want to create (or an existing file that you want to edit) like this:
+
+```bash
+[mtop@albiorix ~]$ nano test_file.txt
+```
+
+This will bring up the `nano` interface like this:
+
+```bash
+  GNU nano 2.0.9                        File: test_file.txt                                                       
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   [ New File ]
+^G Get Help        ^O WriteOut        ^R Read File	 ^Y Prev Page       ^K Cut Text        ^C Cur Pos
+^X Exit            ^J Justify         ^W Where Is        ^V Next Page       ^U UnCut Text      ^T To Spell
+```
+
+
 
