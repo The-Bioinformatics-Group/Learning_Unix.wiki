@@ -1,4 +1,4 @@
-1. Using ssh
+1. [Using ssh](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Connect-to-a-remote-server-using-ssh)
 1. [The most important command to learn](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/The-most-important-command-to-learn)
 1. [Listing files and directories](http://www.ee.surrey.ac.uk/Teaching/Unix/unix1.html)
 1. [Handling files](http://www.ee.surrey.ac.uk/Teaching/Unix/unix2.html)
