@@ -18,7 +18,7 @@ RSA key fingerprint is 4b:1e:99:2e:01:e3:3e:0c:69:93:77:23:5e:d2:91:15.
 Are you sure you want to continue connecting (yes/no)?
 ````
 
-Just type "yes" to be logged in.
+Just type `yes` to be logged in.
 
 # Changing password
 
