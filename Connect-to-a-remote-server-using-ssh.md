@@ -1,4 +1,4 @@
-On this course we will be working on a remote server during the exercise. We'll use the program `ssh` for connecting to the server, and this program requires (1) an address to the server, (2) a user name, and (3) a password for your account. You should already have received these from one of the teachers on the course. `ssh` works like this:
+On this course we will be working on a remote server during the exercise. We'll use the program `ssh` for connecting to the server, and this program requires (1) an address to the server (2) a user name and (3) a password for your account. You should already have received these from one of the teachers on the course. `ssh` works like this:
 
 ```bash
 ssh -Y USER@ADDRESS
