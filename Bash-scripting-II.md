@@ -65,4 +65,5 @@ Hello mtop
 ``` 
 
 Do you remember how the shell stores your username? If not, have a look [here](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Your-environment) again before you continue.
- 
+
+You can add some other commands to the script you just made, for instance displaying time (use the command 'date') and working directory ('pwd') with text. 
