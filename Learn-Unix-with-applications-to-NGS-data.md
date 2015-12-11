@@ -10,7 +10,7 @@
 1. [File permissions](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/File-permissions)
 
 # Third lecture
-
+1. [Intro scripting] (https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Intro_scripting)
 1. [Bash scripting I](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Bash-scripting-I)
 1. [Bash scripting II](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Bash-scripting-II)
 1. [Bash scripting III](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Bash-scripting-III)
