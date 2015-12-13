@@ -41,7 +41,7 @@ The `scp` command, as you know, is using the syntax `scp <source> <destination>`
 The behaviour of `rsync` can be modified with a variety of options and you can read more about these [here](http://www.tecmint.com/rsync-local-remote-file-synchronization-commands/).
 
 # wget
-Downloading data from the web can be done using several different programs. The most common method is to direct a regular web browser to a [URL](https://en.wikipedia.org/wiki/Uniform_Resource_Locator) and the download starts automatically, or you have to save the content displayed manually. This can sometimes be a complicated procedure (e.g. have a look at [this file](http://albiorix.bioenv.gu.se/web_data/unix/sequences.fasta), and imagen the steps you need to take to download it to Albiorix). A simpler method is to use the `wget` program like this:
+Downloading data from the web can be done using several different programs. The most common method is to direct a regular web browser to a [URL](https://en.wikipedia.org/wiki/Uniform_Resource_Locator) and the download starts automatically, or you have to save the content displayed manually. This can sometimes be a complicated procedure (e.g. have a look at [this file](http://albiorix.bioenv.gu.se/web_data/unix/sequences.fasta), and imagen the steps you need to take to download it to a remote server). A simpler method is to use the `wget` program like this:
 
 ```bash
 [mtop@albiorix files]$ wget http://albiorix.bioenv.gu.se/web_data/unix/sequences.fasta
