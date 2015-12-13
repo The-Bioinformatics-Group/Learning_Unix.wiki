@@ -24,7 +24,7 @@ echo Hello World
 ^X Exit       ^J Justify    ^W Where Is   ^V Next Page  ^U UnCut Text ^T To Spell
 ```
 
-On the first line we see the command `echo Hello World`that we added previously. Let's move that down a couple of lines and ad a shebang in it's place:
+On the first line we see the command `echo Hello World`that we added previously. Let's move that down a couple of lines and add a shebang in it's place:
 
 ```bash
   GNU nano 2.0.9               File: hello_world.sh                           Modified  
