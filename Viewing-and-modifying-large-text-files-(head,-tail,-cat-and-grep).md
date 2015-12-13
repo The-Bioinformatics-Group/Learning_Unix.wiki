@@ -21,10 +21,10 @@ Now, use the manual page for `tail` to find out how to view more than 10 lines a
 
 This prints out the lines to the screen. However, we can redirect the output to a file with the `>` symbol. Like this: `[print command] > file.txt`. The double angle bracket, `>>`, does the same thing but appends information to a file rather than overwriting it.
 
-Use the `>` to print the last 50 lines of a fastq file to a new file, called tail50.txt
+Use the `>` to print the last 50 lines of the fastq file to a new file, called tail50.txt
 Open the new file in less with `less tail50.txt`
 
-One of the most useful commands in the Terminal is `grep`. This command searches through a text for lines matching a given argument and prints out only the lines that contain the argument. Try using `grep` to pull out any read that contains the sequence ATTCC from a fastq file:
+One of the most useful commands in the Terminal is `grep`. This command searches through a text for lines matching a given argument and prints out only the lines that contain the argument. Try using `grep` to pull out any read that contains the sequence ATTCC from the original fastq file:
 
 ```bash
 [pierre@albiorix ~]$ grep "ATTCC" FR32_ATCACG_before.fastq
