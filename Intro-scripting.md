@@ -13,7 +13,7 @@ To make a script work you need an _interpreter_ for the script language. An exam
        </BODY>
     </HTML>
 
-You can save this as a text file, call it 'hello.html', and then use "Open file" in a web browser to display it.
+You can save this as a text file, call it 'hello.html', and then use "Open file" in a web browser to display it. Alternatively you can view the file with the command `firefox hello.thml`.
 
 When writing scripts for your own computer to execute, there are three main languages that are used within bioinformatics:
 
