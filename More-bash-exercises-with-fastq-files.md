@@ -24,4 +24,4 @@ Step two; insert the character `>` at the beginning of the identifier lines. Fin
 
 
 ### Exercise 4. 
-From all of the fastq files, pull out the reads containing the sequence ATTTTGCGC and, using an ASCII table from the Internet, make sure that the quality score of the last base of each read is more than 30 (99.9% probability to be correct, ASCII character number 64 for standard Illumina data). 
+From all of the fastq files, pull out the reads containing the sequence ATTTTGCGC and, using an [ASCII table](https://en.wikipedia.org/wiki/FASTQ_format), make sure that the quality score of the last base of each read is more than 30 (99.9% probability to be correct, ASCII character number 64 for standard Illumina data). 
