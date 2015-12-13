@@ -21,6 +21,6 @@ When writing scripts for your own computer to execute, there are three main lang
 * Perl scripts, file suffix is '*.pl'
 * Python scripts, file suffix is '*.py'
 
-Linux/Unix systems usually have interpreters for these three. 
+Linux/Unix systems usually have interpreters for these three languages installed by default. 
 
 Next we will see how to write bash scripts. 
