@@ -1,5 +1,5 @@
 # What is a script?
-There are many programming languages that are used to create programs for the computer to execute. Usually the source code for the program needs to be _compiled_ before they can be used. But programs can also be written as simple text files to be executed directly without compiling, and these are called _scripts_. 
+There are many programming languages that are used to create programs for the computer to execute. Usually the source code for the program needs to be _compiled_ (transformed into zeros and once that the computer can understand) before they can be used. But programs can also be written as simple text files with code that is compiled when executed, and these are called _scripts_. 
 
 To make a script work you need an _interpreter_ for the script language. An example that most people have encountered is HTML (HyperText Markup Language) which is used for web pages. The interpreter is the web browser itself. That is why different browsers may display pages somewhat different. Below is a simple web page source code example in which you see different tags/codes for title, headline and text, all enclosed by "<  >", and you can see there are starting tags and ending tags, the latter have a '/' before the tag name. The first tag tells the web browser that this is an HTML file to be displayed:  
 
