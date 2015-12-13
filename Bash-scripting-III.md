@@ -1,4 +1,4 @@
-In this exercise you'll learn how to make a dynamic bash script that takes command line options. You will also learn how to add comments to your code sothat you and others will understand what it does.
+In this exercise you'll learn how to make a dynamic bash script that takes command line options. You will also learn how to add comments to your code so that you and others will understand what it does.
 
 Create a file called `fastq_stats.sh` and make it executable. Open it in your favorit text editor and add a shebang. The next thing to add is a description of your program, what it does and how it works. It could look like this:
 
