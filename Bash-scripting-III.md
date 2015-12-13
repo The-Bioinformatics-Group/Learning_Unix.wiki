@@ -46,7 +46,7 @@ echo "Number of sequences: " $COUNT
 echo "Sequence length: " $LENGTH
 ``` 
 
-There is a fastq file named "seq.fastq" in `/usr/local/files/course` that you can copy to your home directory and use as input file.
+There is a fastq file named "seq.fastq" in `/usr/local/files/course` (on Albiorix) or `/tmp/course` (on rudy) that you can copy to your home directory and use as input file.
 
 ```bash
 [mtop@albiorix ~]$ ./fastq_stats.sh seq.fastq 
