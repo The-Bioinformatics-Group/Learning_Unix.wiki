@@ -21,7 +21,3 @@ Step one; get rid of the quality score and “+” lines in the fastq files (Hin
 Step two; insert the character `>` at the beginning of the identifier lines. Finding and Replacing in the bash shell can be done using the `sed` command. The syntax for this command is as follows: 
 
 `sed –i ‘s/[TEXT TO BE REPLACED]/[REPLACEMENT TEXT]/g’ FILENAME`
-
-
-### Exercise 4. 
-From all of the fastq files, pull out the reads containing the sequence ATTTTGCGC and, using an [ASCII table](https://en.wikipedia.org/wiki/FASTQ_format), make sure that the quality score of the last base of each read is more than 30 (99.9% probability to be correct, ASCII character number 64 for standard Illumina data). 
