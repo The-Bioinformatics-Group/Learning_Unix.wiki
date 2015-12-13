@@ -15,7 +15,7 @@ Use `less` to view a fastq file. You can move down through the file with space, 
 
 You can also view the top or bottom 10 lines of a file with the commands `head` and `tail`.
 
-Use `tail` to view the bottom 10 lines of a fastq file.
+Use `tail` to view the bottom 10 lines of the fastq file just downloaded.
 
 Now, use the manual page for `tail` to find out how to view more than 10 lines and use `tail` again to view the bottom 50 lines of a fastq file.
 
