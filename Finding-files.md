@@ -39,7 +39,7 @@ In this example we're looking for the text editor `VIM` and found both the binar
 OK, so when typing `vim` in the shell it is the version of the program installed in `/usr/local/bin` that will be executed.
 
 # Finding files
-Finding regular files and directories is just as easy as finding a program. Move over to the directory `/usr/local/files` to see if there are any PDF files located there. 
+Finding regular files and directories is just as easy as finding a program. On Albiorix, move over to the directory `/usr/local/files` to see if there are any PDF files located there (if you are working on your local machine or on another remote server you can instead move to e.g. the directory `/tmp` or `/`). 
 
 ```bash
 [mtop@albiorix ~]$ cd /usr/local/files/
