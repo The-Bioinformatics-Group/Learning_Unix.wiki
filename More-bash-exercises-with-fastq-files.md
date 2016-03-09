@@ -6,6 +6,12 @@ The files we will use can be downloaded using the following commands:
 [pierre@albiorix ~]$ wget --no-check-certificate https://github.com/DeWitP/pipelines_2015/raw/master/RNA-Seq_materials/data/FR82_GGCTAC_after.fastq.gz
 ```
 
+Then you can uncompress the files with the command:
+
+```bash
+[pierre@albiorix ~]$ gunzip *.gz
+```
+
 ### Exercise 1. 
 Use `cat` piped together with `grep` to pull out all the identifier lines from the files FR32_ATCACG_before.fastq and FR82_GGCTAC_after.fastq and redirect them into a new file called "identifiers_combined.txt"
 
