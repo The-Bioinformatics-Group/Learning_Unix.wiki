@@ -1,5 +1,9 @@
 Using `grep` in combination with other commands can be a very powerful tool. Below, we will work through some exercises that will highlight the utility of these commands for working with large text files such as fastq files. 
-(The fastq files can be found [here](https://github.com/DeWitP/pipelines_2015/raw/master/RNA-Seq_materials/data/). Download them using `wget`, then unpack them using `gunzip`)
+The files we will use can be downloaded using the following commands:
+
+```bash
+[pierre@albiorix ~]$ wget --no-check-certificate https://github.com/DeWitP/pipelines_2015/raw/master/RNA-Seq_materials/data/FR32_ATCACG_before.fastq.gz
+[pierre@albiorix ~]$ wget --no-check-certificate https://github.com/DeWitP/pipelines_2015/raw/master/RNA-Seq_materials/data/FR82_GGCTAC_after.fastq.gz
 
 ### Exercise 1. 
 Use `cat` piped together with `grep` to pull out all the identifier lines from the files FR32_ATCACG_before.fastq and FR82_GGCTAC_after.fastq and redirect them into a new file called "identifiers_combined.txt"
