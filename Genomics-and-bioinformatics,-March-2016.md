@@ -14,4 +14,4 @@
 1. [Moving data](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Moving-data)
 1. [Handling large text files](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Viewing-and-modifying-large-text-files-(head,-tail,-cat-and-grep))
 1. [More exercises with fastq files](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/More-bash-exercises-with-fastq-files)
-1. [Exercise to hand in for grades](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Exercise-to-hand-in-for-grades)
+
