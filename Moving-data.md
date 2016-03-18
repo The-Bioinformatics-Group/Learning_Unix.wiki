@@ -38,6 +38,13 @@ The `scp` command, as you know, is using the syntax `scp <source> <destination>`
 
 `scp` is a very powerful and often used command for moving data between computers, but it suffers from one flaw that makes it unsuitable for moving large files. If the transfer is interrupted (which it is likely to be if large files are moved and/or the network is unstable), `scp` is unable to restart where it stopped, and will instead start from the beginning again. If you want to move large files it is then better to use the program `rsync` that only sends the differences between a set of files over the network. This also makes `rsync` a useful tool for creating and updating backups of your data. The main part of your files will only be copied once, and only changes you make to the data will be copied next time you run `rsync`.
 
+Here is an example command that can serve as a starting point:
+
+```bash
+topel@Slartibartfasts:~$ rsync -hav <TARGET> <DESTINATION>
+``` 
+Here, `<TARGET>` is the file that should be transfered (an can be on another network attached computer) and `<DESTINATION>` is where it should be copied.
+
 The behaviour of `rsync` can be modified with a variety of options and you can read more about these [here](http://www.tecmint.com/rsync-local-remote-file-synchronization-commands/).
 
 # wget
