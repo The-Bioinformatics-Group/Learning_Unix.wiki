@@ -4,7 +4,7 @@ On this course we will be working on a remote server during the exercise. We'll 
 ssh -Y USER@ADDRESS
 ```
 
-To start with, open a terminal window (e.g "Terminal" on MAC OSX and GNU/Linux, or MobaXterm on Windows) and type the command above, but exchange `USER` and `ADDRESS` with the information provided by the teacher. It could look something like this:
+To start with, open a terminal window (e.g "Terminal" on MAC OSX and GNU/Linux, or [MobaXterm](http://mobaxterm.mobatek.net/) on Windows) and type the command above, but exchange `USER` and `ADDRESS` with the information provided by the teacher. It could look something like this:
 
 ```bash
 topel@Slartibartfasts:~$ ssh -Y mats@albiorix.bioenv.gu.se
