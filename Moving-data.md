@@ -18,7 +18,7 @@ This command is used for copying files between computers using an encrypted conn
 topel@Slartibartfasts:~$ scp alignment.fst mtop@albiorix.bioenv.gu.se:.
 ```
 
-where I'm copying the source file `alignment.fst` to the destination `mtop@albiorix.bioenv.gu.se:.`. Note the similarity to the username and address of Albiorix you used when connecting using ssh. One small but important difference are the characters `:.` at the end of the address. The string to the left of the `:` character is the address to the computer I'm copying the file to, and everything on the left side is the [path](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Finding-files) on the remote filesystem were I want to save the copy. Here, condensed to a single `.` representing my home directory, which is the first place I will end up in when logging in to Albiorix.
+where I'm copying the source file `alignment.fst` to the destination `mtop@albiorix.bioenv.gu.se:.`. Note the similarity to the username and address of Albiorix you used when connecting using ssh. One small but important difference are the characters `:.` at the end of the address. The string to the left of the `:` character is the address to the computer I'm copying the file to, and everything on the right side is the [path](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Finding-files) on the remote filesystem were I want to save the copy. Here, condensed to a single `.` representing my home directory, which is the first place I will end up in when logging in to Albiorix.
 
 ### Moving data to your computer
 The simplest way of moving data from Albiorix (or other remote server) is to put the file that should be moved in your home directory like this:
