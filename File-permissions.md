@@ -74,6 +74,6 @@ We can in a similar way add (`+`) or remove (`-`) the `r`, `w`and `x` permission
 [mtop@albiorix ~]$ ls -l hello_world.sh
 -rwxr-xr-x 1 mtop diatom 0 Oct 23 13:07 hello_world.sh
 [mtop@albiorix ~]$
+```
 
-
-Take some time to play around with this command before you continue.
+Take some time to play around with the `chmod` command before you continue.
