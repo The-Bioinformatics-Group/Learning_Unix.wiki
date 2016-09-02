@@ -34,8 +34,8 @@ Everyone else has **r**ead permissions (characters 8-10)
 OK, so we (category "everyone else") have rights to read this file but not change/write to it. Let's have a look at one more file. This time we look at a binary (program) file:
 
 ```bash
-[mtop@albiorix ~]$ ls -l /usr/local/bin/samtools 
--rwxr-xr-x 1 root root 1468981 Sep 20  2013 /usr/local/bin/samtools
+[mtop@albiorix ~]$ ls -l /usr/local/bin/vim 
+-rwxr-xr-x 1 root root 2137360 Sep  2 13:28 /usr/local/bin/vim
 [mtop@albiorix ~]$ 
 ```
 
