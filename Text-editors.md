@@ -57,7 +57,7 @@ This will bring up the `nano` interface like this:
 ^X Exit           ^J Justify        ^W Where Is       ^V Next Page      ^U UnCut Text     ^T To Spell
 ```
 
-You can start adding content to your new file by typing in text in the blank area. At the bottom you'll see the different instructions you can give `nano`. The different shortcuts all start with the character "^" which represents the "Ctrl" key on your keybord. Hence, to save the file you press "Ctrl" and the "r" key (Ctrl+r), to save and exit press "Ctrl+x" and so on. You'll then be asked if you whant to "Save modified buffer" (meaning "Save the content of the file") and then which file to save to. Play around with `nano` for a while to get comfortable with the program before you move on.
+You can start adding content to your new file by typing in text in the blank area. At the bottom you'll see the different instructions you can give `nano`. The different shortcuts all start with the character "^" which represents the "Ctrl" key on your keybord. Hence, to save your changes to the file you press "Ctrl" and the "o" key (Ctrl+o), to save and exit press "Ctrl+x" and so on. You'll then be asked if you whant to "Save modified buffer" (meaning "Save the content of the file") and then which file to save to. Play around with `nano` for a while to get comfortable with the program before you move on.
 
 ## VIM
 This is a very powerful editor that has an active user community. Learning to use the more advanced features of VIM is out of the scope of this course, and we will only show the absolute necessary commands here. If you are comfortable using any of the other editors (e.g. `nano`) and want to get on with the rest of the exercises then it is OK to skip this part.
