@@ -2,7 +2,7 @@ To view what fastq files look like, we can open part of them in a Text Editor. A
 Start by downloading a sample fastq file like this:
 
 ```bash
-[pierre@albiorix ~]$ wget --no-check-certificate https://github.com/DeWitP/pipelines_2015/raw/master/RNA-Seq_materials/data/FR32_ATCACG_before.fastq.gz
+[pierre@albiorix ~]$ wget --no-check-certificate https://github.com/DeWitP/Bioinformatic_Pipelines/raw/master/RNA-Seq_materials/data/FR32_ATCACG_before.fastq.gz
 ```
 
 Then unzip the compressed file with the program gzip by typing 
