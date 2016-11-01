@@ -5,7 +5,6 @@
 1. [Finding files](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Finding-files)
 1. [File permissions](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/File-permissions)
 1. [Moving data](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Moving-data)
-1. [Copy the course data](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Getting-your-copy-of-the-course-data)
 1. [Handling large text files](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Viewing-and-modifying-large-text-files-(head,-tail,-cat-and-grep))
 1. [More exercises with fastq files](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/More-bash-exercises-with-fastq-files)
 1. [Bash scripting I](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Bash-scripting-I)
