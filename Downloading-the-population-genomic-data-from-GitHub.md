@@ -74,4 +74,11 @@ We get an error message. This is because GitHub only allows you to clone reposit
 
 Now, we can try cloning the repository again, using the passphrase 'pipelines2016' when prompted for a password.
 
-The download will take a little while, when it is done you can explore the subdirectories. There is one for the RAD exercises that we will do today, and one for the RNA-Seq exercises that we will work with on days 2 and 3. In each of these, there is a 'data' and a 'scripts' folder. We will be working in the 'data' folder and call the scripts from there. 
+The download will take a little while, when it is done you can explore the subdirectories. There is one for the RAD exercises that we will do today, and one for the RNA-Seq exercises that we will work with on days 2 and 3. In each of these, there is a 'data' and a 'scripts' folder. We will be working in the 'data' folder and call the scripts from there.
+
+Before we can work with the data files, however, we need to decompress them. The file extension .gz means that they have been compressed with the software gzip in order to save space. To decompress them with gunzip, type:
+
+```bash
+[mtop@compute-0-8 mtop]$ gunzip *.gz
+```
+ 
