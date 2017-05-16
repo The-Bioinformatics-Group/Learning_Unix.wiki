@@ -51,7 +51,7 @@ The behaviour of `rsync` can be modified with a variety of options and you can r
 Downloading data from the web can be done using several different programs. The most common method is to direct a regular web browser to a [URL](https://en.wikipedia.org/wiki/Uniform_Resource_Locator) and the download starts automatically, or you have to save the content displayed manually. This can sometimes be a complicated procedure (e.g. have a look at [this file](https://raw.githubusercontent.com/DeWitP/Bioinformatic_Pipelines/master/sequences.fasta), and imagine the steps you need to take to download it to a remote server). A simpler method is to use the `wget` program like this:
 
 ```bash
-[mtop@albiorix files]$ wget https://raw.githubusercontent.com/DeWitP/Bioinformatic_Pipelines/master/sequences.fasta
+[mtop@albiorix files]$ wget --no-check-certificate https://raw.githubusercontent.com/DeWitP/Bioinformatic_Pipelines/master/sequences.fasta
 ```
 
 which will in one step download the file to your working directory.
