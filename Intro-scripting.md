@@ -20,7 +20,8 @@ When writing scripts for your own computer to execute, there are three main lang
 * shell scripts (bash scripts), file suffix is '*.sh'
 * Perl scripts, file suffix is '*.pl'
 * Python scripts, file suffix is '*.py'
+* ... and of course, R scripts, suffix '*.R'
 
-Linux/Unix systems usually have interpreters for these three languages installed by default. 
+Linux/Unix systems usually have interpreters for these three languages installed by default, and all are free. 
 
 Next we will see how to write bash scripts. 
