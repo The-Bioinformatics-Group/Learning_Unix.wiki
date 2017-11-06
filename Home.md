@@ -10,4 +10,4 @@ Welcome to the Learning Unix wiki!
 
 * [Genomics and bioinformatics, March 2016](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Genomics-and-bioinformatics,-March-2016)
 
-* [Assembly of short read data, 2017](https://github.com/n-equals-one/Tutorials/wiki/Assembly-of-short-read-data-2017)
+* [Assembly of short read data, 2017](https://github.com/n-equals-one/Tutorials/wiki/Assembly-of-short-read-data-2017:)
