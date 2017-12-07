@@ -50,10 +50,57 @@ drwxr-xr-x 2 mtop diatom 4096 Dec  7 08:52 course
 drwxr-xr-x 2 mtop diatom 4096 Dec  7 08:24 Desktop
 drwxr-xr-x 2 mtop diatom 4096 Dec  7 08:23 ncbi
 ```
-Now we cam move into that directory (making our current working directory) with the following command.
+Now we can move into that directory (making it our current working directory) with the following command.
 
 ```bash
 [mtop@albiorix ~]$ cd course/
 [mtop@albiorix course]$
 ``` 
 Notice that the prompt has changed to indicate the the current working directory now is `course`.
+For the purpose of this exercise we will create a few empty files to practice on.
+
+```bash
+[mtop@albiorix course]$ touch file1.txt
+[mtop@albiorix course]$ touch file2.txt
+[mtop@albiorix course]$ ls -l
+total 0
+-rw-r--r-- 1 mtop diatom 0 Dec  7 09:10 file1.txt
+-rw-r--r-- 1 mtop diatom 0 Dec  7 09:12 file2.txt
+```
+Let's alos create one more directory.
+
+```bash
+[mtop@albiorix course]$ mkdir data
+[mtop@albiorix course]$ ls -l
+total 4
+drwxr-xr-x 2 mtop diatom 4096 Dec  7 09:14 data
+-rw-r--r-- 1 mtop diatom    0 Dec  7 09:10 file1.txt
+-rw-r--r-- 1 mtop diatom    0 Dec  7 09:12 file2.txt
+``` 
+
+We can move files around using the command `mv`. The following command will move `file1.txt` into the directory `data`.
+
+```bash
+[mtop@albiorix course]$ mv file1.txt data
+[mtop@albiorix course]$ ls -l
+total 4
+drwxr-xr-x 2 mtop diatom 4096 Dec  7 09:15 data
+-rw-r--r-- 1 mtop diatom    0 Dec  7 09:12 file2.txt
+```
+We can also have a look at the files in other directories then the current working directory. The following command will list the files inside the directory `data`.
+
+```bash
+[mtop@albiorix course]$ ls -l data/
+total 0
+-rw-r--r-- 1 mtop diatom 0 Dec  7 09:10 file1.txt
+```
+
+The command `mv` can also be used for renaming files like this.
+
+```bash
+[mtop@albiorix course]$ mv file2.txt new.txt
+[mtop@albiorix course]$ ls -l
+total 4
+drwxr-xr-x 2 mtop diatom 4096 Dec  7 09:15 data
+-rw-r--r-- 1 mtop diatom    0 Dec  7 09:12 new.txt
+``` 
