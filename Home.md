@@ -12,4 +12,4 @@ Welcome to the Learning Unix wiki!
 
 * [Assembly of short read data, 2017](https://github.com/n-equals-one/Tutorials/wiki/Assembly-of-short-read-data-2017:)
 
-* [Xiamen University] 
+* [Xiamen University](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Xiamen-University) 
