@@ -67,16 +67,18 @@ total 0
 -rw-r--r-- 1 mtop diatom 0 Dec  7 09:10 file1.txt
 -rw-r--r-- 1 mtop diatom 0 Dec  7 09:12 file2.txt
 ```
-Let's alos create one more directory.
+We can create several directories at the same time by providing two or more directory names to `mkdir`.
 
 ```bash
-[mtop@albiorix course]$ mkdir data
+[mtop@albiorix course]$ mkdir data scripts
 [mtop@albiorix course]$ ls -l
 total 4
 drwxr-xr-x 2 mtop diatom 4096 Dec  7 09:14 data
 -rw-r--r-- 1 mtop diatom    0 Dec  7 09:10 file1.txt
 -rw-r--r-- 1 mtop diatom    0 Dec  7 09:12 file2.txt
+drwxr-xr-x 2 mtop diatom 4096 Dec  7 09:14 scripts
 ``` 
+
 
 We can move files around using the command `mv`. The following command will move `file1.txt` into the directory `data`.
 
@@ -86,6 +88,7 @@ We can move files around using the command `mv`. The following command will move
 total 4
 drwxr-xr-x 2 mtop diatom 4096 Dec  7 09:15 data
 -rw-r--r-- 1 mtop diatom    0 Dec  7 09:12 file2.txt
+drwxr-xr-x 2 mtop diatom 4096 Dec  7 09:14 scripts
 ```
 We can also have a look at the files in other directories then the current working directory. The following command will list the files inside the directory `data`.
 
@@ -103,4 +106,25 @@ The command `mv` can also be used for renaming files like this.
 total 4
 drwxr-xr-x 2 mtop diatom 4096 Dec  7 09:15 data
 -rw-r--r-- 1 mtop diatom    0 Dec  7 09:12 new.txt
+drwxr-xr-x 2 mtop diatom 4096 Dec  7 09:14 scripts
 ``` 
+Empty directories can be removed like this:
+
+```bash
+[mtop@albiorix course]$ rmdir scripts/
+[mtop@albiorix course]$ ls -l
+total 4
+drwxr-xr-x 2 mtop diatom 4096 Dec  7 09:15 data
+-rw-r--r-- 1 mtop diatom    0 Dec  7 09:12 new.txt
+```
+
+Directories that contains files or other directories can not be removed using `rmdir`. Instead the command `rm` with the options `-r` (recursively remove) has to be used.
+
+```bash
+[mtop@albiorix course]$ rm -r data/
+[mtop@albiorix course]$ ls -l
+total 0
+-rw-r--r-- 1 mtop diatom 0 Dec  7 09:12 new.txt
+[mtop@albiorix course]$
+```
+
