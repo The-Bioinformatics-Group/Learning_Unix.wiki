@@ -2,7 +2,7 @@ Welcome to the Learning Unix wiki!
 
 # Courses
 
-* [An introduction to bioinformatic tools for metagenetic and population genomic data analysis 5-9 November 2018](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/An-introduction-to-bioinformatic-tools-for-metagenetic-and-population-genomic-data-analysis,-November-2018)
+* [An introduction to bioinformatic tools for metagenetic and population genomic data analysis 5-9 November 2018](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/An-introduction-to-bioinformatic-tools-for-population-genomic-data-analysis,-November-2018)
 
 * [Learn Unix with applications to NGS data](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Learn-Unix-with-applications-to-NGS-data)
 
