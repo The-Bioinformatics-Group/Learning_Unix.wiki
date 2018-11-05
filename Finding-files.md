@@ -88,9 +88,9 @@ Note how we used the string `*.pdf` to indicate "files of any name that ends wit
 You can have a look at one of the files like this:
 
 ```bash
-[mtop@albiorix files]$ gnome-open Albiorix/Using_Albiorix_v.3.pdf
+[mtop@albiorix files]$ xdg-open Albiorix/Using_Albiorix_v.3.pdf
 ```
-(Note: The command `gnome-terminal` can be exchanged for `open` if you run this exercise on a local file system using ModiXterm or MacOSX)   
+ 
 In bioinformatics you'll often create very many, and very large files. These files may cause problems by filling up your filesystem and increasing you backup costs, so it is a good idea to keep an eye on them so that you can compress them or simply remove them after an analysis is finished. You can find files that are larger then, say, 100M like this ...
 
 ```bash
