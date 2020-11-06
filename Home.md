@@ -2,7 +2,7 @@ Welcome to the Learning Unix wiki!
 
 # Courses
 
-* [An introduction to bioinformatic tools for population genomic data analysis](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/An-introduction-to-bioinformatic-tools-for-population-genomic-data-analysis)
+* [An introduction to bioinformatic pipelines for population genomic data analysis](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/An-introduction-to-bioinformatic-pipelines-for-population-genomic-data-analysis)
 
 * [Learn Unix with applications to NGS data](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Learn-Unix-with-applications-to-NGS-data)
 
