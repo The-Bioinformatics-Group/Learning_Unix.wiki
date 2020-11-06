@@ -46,7 +46,6 @@ Make sure you find the character \` (which is different from ´ and ') on your k
 
 ```
 export NOW=`date`
-
 ```
 
 Let's wrap things up and put our new variable to use in a small (but rather silly) oneliner.
