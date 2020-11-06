@@ -1,8 +1,8 @@
-Sometimes you might wonder where a particular program is installed on the computer. Wouldn't it be great if there where a command that could **locate** any program on the system? Or something that could **find** a particular file in a subdirectory? You're in luck, there are actually programs that can do these things and in this exercise you will learn how to find programs, files and directories. 
+Sometimes you might wonder where a particular program is installed on the computer. Wouldn't it be great if there were a command that could **locate** any program on the system? Or something that could **find** a particular file in a subdirectory? You're in luck, there are actually programs that can do these things and in this exercise you will learn how to find programs, files and directories. 
 
 
 # Finding programs
-When you type a command in your shell, the computer will start looking for a program with that name in the directories stored in the `PATH` variable (the path for short). Return to the exercise about [your environment](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Your-environment) if you need to refresh your memory on environmental variables. While we are at it, let's have a look at what the `PATH` variable have in store:
+When you type a command in your shell, the computer will start looking for a program with that name in the directories stored in the `PATH` variable ('the path', for short). Return to the exercise about [your environment](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Your-environment) if you need to refresh your memory on environmental variables. While we are at it, let's have a look at what the `PATH` variable has in store:
 
 ```bash
 [mtop@albiorix ~]$ echo $PATH
@@ -18,9 +18,9 @@ The output is a list of directories separated by colons (:). The computer will s
 [mtop@albiorix ~]$ 
 ```
 
-This means that there is no program called `hello` located in any of the directories in the path. Such a program might be located somewhere else, but you shell can't find it right now.
+This means that there is no program called `hello` located in any of the directories in the path. Such a program might be located somewhere else, but your shell can't find it right now.
 
-Sometimes a program is installed in many different locations in your path. You can find then using the command `whereis`:
+Sometimes a program is installed in many different locations in your path. You can find them using the command `whereis`:
 
 ```bash
 [mtop@albiorix ~]$ whereis vim
@@ -28,7 +28,7 @@ vim: /usr/bin/vim /usr/local/bin/vim /usr/share/vim /usr/share/man/man1/vim.1.gz
 [mtop@albiorix ~]$
 ```
 
-In this example we're looking for the text editor `VIM` and found both the binary program (`/usr/bin/vim` and `/usr/local/bin/vim`) the source files (`/usr/share/vim`) and the manual pages (`/usr/share/man/man1/vim.1.gz`) for the program. Alright, so we have two binaries to chose from. Which one is first found when searching the directories in the `PATH` variable? Let's find out:
+In this example we're looking for the text editor `VIM` and find the binary program (`/usr/bin/vim` and `/usr/local/bin/vim`), the source files (`/usr/share/vim`), and the manual pages (`/usr/share/man/man1/vim.1.gz`) for the program. Alright, so we have two binaries to chose from. Which one is first found when searching the directories in the `PATH` variable? Let's find out:
 
 ```bash
 [mtop@albiorix ~]$ which vim
@@ -83,7 +83,7 @@ Notice how the prompt (`[mtop@albiorix ~]$`) changed to indicate that you moved 
 ./qiime/5_taxa/taxa_summary_plots/charts/DAYRtL7j0L40hjjr6jGnwfRE1yGFYG_legend.pdf
 ```
 
-Note how we used the string `*.pdf` to indicate "files of any name that ends with .pdf". The character \* is a [wildcard character](https://en.wikipedia.org/wiki/Wildcard_character) that here represents "any number of any type of character". Each line contains the path to a PDF files in this directory (or a subdirectory). Also note that each path begins with the character `.`. This character has a special meaning in Unix and here represents the current working directory (e.g. `/usr/local/files`). 
+Note how we used the string `*.pdf` to indicate "files of any name that end with .pdf". The character \* is a [wildcard character](https://en.wikipedia.org/wiki/Wildcard_character) that here represents "any number of any type of character". Each line contains the path to a PDF files in this directory (or a subdirectory). Also note that each path begins with the character `.`. This character has a special meaning in Unix, where it represents the current working directory (e.g. `/usr/local/files`). 
 
 You can have a look at one of the files like this:
 
@@ -91,7 +91,7 @@ You can have a look at one of the files like this:
 [mtop@albiorix files]$ xdg-open Albiorix/Using_Albiorix_v.3.pdf
 ```
  
-In bioinformatics you'll often create very many, and very large files. These files may cause problems by filling up your filesystem and increasing you backup costs, so it is a good idea to keep an eye on them so that you can compress them or simply remove them after an analysis is finished. You can find files that are larger then, say, 100M like this ...
+In bioinformatics you'll often create very many, and very large files. These files may cause problems by filling up your filesystem and increasing your backup costs, so it is a good idea to keep an eye on them so that you can compress them or simply remove them after an analysis is finished. You can find files that are larger then, say, 100M like this:
 
 ```bash
 [mtop@albiorix files]$ find -size +100M
@@ -112,7 +112,7 @@ In bioinformatics you'll often create very many, and very large files. These fil
 [mtop@albiorix files]$ 
 ```
 
-... and you'll find empty files like this:
+And you'll find empty files like this:
 
 ```bash
 [mtop@albiorix files]$ find -empty
@@ -120,10 +120,10 @@ In bioinformatics you'll often create very many, and very large files. These fil
 [mtop@albiorix files]$ 
 ```
 
-You can read more about the find command [here.](https://www.linux.com/learn/tutorials/316404-10-tips-for-using-gnu-find)
+You can read more about the find command [here](https://www.linux.com/training-tutorials/10-tips-using-gnu-find).
 
 # Find things fast
-The find command can sometimes be a bit slow if you for example are searching directories with lots of files. There is a (sometimes) faster way of finding files called `locate`. The computer will on a regular basis go over all the files on the system and store their location in a database. Searching this database is much faster then searching the whole filesystem for a particular file. Here we try to locate a file called "beagle_optimiser":
+The find command can sometimes be a bit slow, for example if you are searching directories with lots of files. There is a (sometimes) faster way of finding files called `locate`. The computer will on a regular basis go over all the files on the system and store their location in a database. Searching this database is much faster then searching the whole filesystem for a particular file. Here we try to locate a file called "beagle_optimiser":
 
 ```bash
 [mtop@albiorix files]$ locate beagle_optimiser
@@ -135,4 +135,4 @@ The find command can sometimes be a bit slow if you for example are searching di
 [mtop@albiorix files]$
 ```
 
-Note how it also found the files `.git` and `README`. The reason for that is that they have the word "beagle_optimiser" in their path. The downside with the `locate` command is that it may take some time before a file is incorporated in the database, making this command less useful for newly created files. 
+Note how it also found the files `.git` and `README`. The reason for that is that they have the word "beagle_optimiser" in their path. The downside with the `locate` command is that it may take some time before a file is incorporated into the database, making this command less useful for newly created files. 
