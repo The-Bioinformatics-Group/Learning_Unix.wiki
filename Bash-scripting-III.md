@@ -37,7 +37,7 @@ In this exercise we make the assumption that all sequences in the file are of th
 LENGTH=`head -4 $1 | tail -1 | wc -m`
 ```
 
-Can you see what this command is doing? You can find out how the two commands `head` and `tail` work by typing `man head`and `man tail`. Finally we print our findings to screen.
+Can you see what this command is doing? You can find out how the two commands `head` and `tail` work by typing `man head` and `man tail`. Finally we print our findings to screen.
 
 ```bash
 # Print some information to screen.
