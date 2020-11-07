@@ -22,7 +22,7 @@ Now, use the manual page for `tail` to find out how to view more than 10 lines, 
 This prints out the lines to the screen. However, we can redirect the output to a file with the `>` symbol. Like this: `[print command] > file.txt`. The double angle bracket, `>>`, does the same thing but appends information to a file rather than overwriting it.
 
 Use the `>` to print the last 50 lines of the fastq file to a new file, called tail50.txt
-Open the new file in less with `less tail50.txt`
+Open the new file in `less` with `less tail50.txt`
 
 One of the most useful commands in the Terminal is `grep`. This command searches through a text for lines matching a given argument and prints out only the lines that contain the argument. Try using `grep` to pull out any read that contains the sequence ATTCC from the original fastq file:
 
@@ -32,7 +32,7 @@ One of the most useful commands in the Terminal is `grep`. This command searches
 
 Used in combination with other commands, `grep` can do almost anything. To combine commands, we can use the “pipe”, `|`. It takes the output from one command and feeds it into another command. 
 
-Try using tail in combination with grep like this: 
+Try using tail in combination with `grep` like this: 
 
 ```bash
 [pierre@albiorix ~]$ tail –n 50 FR32_ATCACG_before.fastq | grep "@"
