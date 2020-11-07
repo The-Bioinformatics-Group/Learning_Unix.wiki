@@ -1,4 +1,4 @@
-To view what fastq files look like, we can open part of them in a Text Editor. As fastq files are quite big, we can open just a part of the file using the editors `less` or `nano`. 
+To see what fastq files look like, we can open part of them in a Text Editor. As fastq files are quite big, we can open just a part of the file using the editors `less` or `nano`. 
 Start by downloading a sample fastq file like this:
 
 ```bash
@@ -11,13 +11,13 @@ Then unzip the compressed file with the program gzip by typing
 [pierre@albiorix ~]$ gunzip FR32_ATCACG_before.fastq.gz
 ```
 
-Use `less` to view a fastq file. You can move down through the file with space, and quit back to the Terminal with `q`.
+Use `less` to view the fastq file. You can move down through the file with space, and quit back to the Terminal with `q`.
 
 You can also view the top or bottom 10 lines of a file with the commands `head` and `tail`.
 
-Use `tail` to view the bottom 10 lines of the fastq file just downloaded.
+Use `tail` to view the bottom 10 lines of the fastq file you just downloaded.
 
-Now, use the manual page for `tail` to find out how to view more than 10 lines and use `tail` again to view the bottom 50 lines of a fastq file.
+Now, use the manual page for `tail` to find out how to view more than 10 lines, and use `tail` again to view the bottom 50 lines of the fastq file.
 
 This prints out the lines to the screen. However, we can redirect the output to a file with the `>` symbol. Like this: `[print command] > file.txt`. The double angle bracket, `>>`, does the same thing but appends information to a file rather than overwriting it.
 
@@ -38,7 +38,7 @@ Try using tail in combination with grep like this:
 [pierre@albiorix ~]$ tail –n 50 FR32_ATCACG_before.fastq | grep "@"
 ```
 
-This will print only the lines containing an @ symbol, i.e. the identifier lines, out of the last 50 lines of a file.
+This will print only the lines containing an @ symbol, i.e. the identifier lines, out of the last 50 lines of the file.
 
 The command `cat` prints a whole text file or combines several files into one and prints to the screen. Using the `–b` flag, you can also count lines.
 
