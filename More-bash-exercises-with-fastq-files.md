@@ -13,7 +13,7 @@ Then you can uncompress the files with the command:
 ```
 
 ### Exercise 1. 
-Use `cat` piped together with `grep` to pull out all the identifier lines from the files FR32_ATCACG_before.fastq and FR82_GGCTAC_after.fastq and redirect them into a new file called "identifiers_combined.txt"
+Use `cat` piped together with `grep` to pull out all the identifier lines from the files `FR32_ATCACG_before.fastq` and `FR82_GGCTAC_after.fastq`, and redirect them into a new file called "identifiers_combined.txt"
 
 ### Exercise 2. 
 Pull out all of the identifiers belonging to sample FR32 from "identifiers_combined.txt", using the barcode sequence at the end of the identifier.
