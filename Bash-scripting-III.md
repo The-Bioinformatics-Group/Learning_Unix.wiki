@@ -21,7 +21,7 @@ ID=`head -1 $1 | cut -c 1-5`
 
 Remember from the comment `# Usage: fastq_stats.sh <fastq file>` that you use the script by typing its name followed by the path to a fastq file. Your shell will remember this syntax and stor the information in two variables named "0" and "1". Consequently, the values of these variables will be "$0" and "$1" as we discussed in the exercise on [your environment](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/Your-environment). To do some computation on our input file we can hence refer to it as "$1". Sweet!
 
-We are using another funky technique here, namely the pipe ("|") character. On the last row we use the command `head -1` to extract the first line of the fastq file (we [know](https://en.wikipedia.org/wiki/FASTQ_format) that this line will contain a sequence header), but instead of printing this line to screen, which is the default behaviour of `head`, we "pipe" it to the next program `cut -c 1-5` that here extracts the first five characters from the every line it receives (only one in this case). The whole thing is enclosed in \` characters, which means we can store the output of this computation to the variable "ID".
+We are using another funky technique here, namely the pipe ("|") character. On the last row we use the command `head -1` to extract the first line of the fastq file (we [know](https://en.wikipedia.org/wiki/FASTQ_format) that this line will contain a sequence header), but instead of printing this line to screen, which is the default behaviour of `head`, we "pipe" it to the next program `cut -c 1-5`, that here extracts the first five characters from every line it receives (only one in this case). The whole thing is enclosed in \` characters, which means we can store the output of this computation to the variable "ID".
 
 Next we'll put this variable to use and count how many times it occurs in the input file:
 
@@ -37,7 +37,7 @@ In this exercise we make the assumption that all sequences in the file are of th
 LENGTH=`head -4 $1 | tail -1 | wc -m`
 ```
 
-Can you see what this command is doing? You can find out how the two commands `head` and `tail` works by typing `man head`and `man tail`. Finally we print our findings to screen.
+Can you see what this command is doing? You can find out how the two commands `head` and `tail` work by typing `man head`and `man tail`. Finally we print our findings to screen.
 
 ```bash
 # Print some information to screen.
@@ -46,7 +46,7 @@ echo "Number of sequences: " $COUNT
 echo "Sequence length: " $LENGTH
 ``` 
 
-There is a fastq file named "seq.fastq" in `/usr/local/files/course` (on Albiorix) or `/tmp/course` (on rudy) that you can copy to your home directory and use as input file.
+There is a fastq file named "seq.fastq" in `/usr/local/files/course` (on Albiorix) or `/tmp/course` (on rudy) that you can copy to your home directory and use as an input file.
 
 ```bash
 [mtop@albiorix ~]$ ./fastq_stats.sh seq.fastq 
@@ -56,4 +56,4 @@ Sequence length:  127
 [mtop@albiorix ~]$ 
 ```
 
-Try to add some more functionality to the script by adding more commands and use more environmental variables.
+Try to add some more functionality to the script by adding more commands and using more environmental variables.
