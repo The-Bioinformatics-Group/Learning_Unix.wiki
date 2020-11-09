@@ -39,76 +39,35 @@ In this example we're looking for the text editor `VIM` and find the binary prog
 OK, so when typing `vim` in the shell it is the version of the program installed in `/usr/local/bin` that will be executed.
 
 # Finding files
-Finding regular files and directories is just as easy as finding a program. On Albiorix, move over to the directory `/usr/local/files` to see if there are any PDF files located there (if you are working on your local machine or on another remote server you can instead move to e.g. the directory `/tmp` or `/`). 
+Finding regular files and directories is just as easy as finding a program. On Albiorix, move over to the directory `/nobackup/data18/Assembly_exercise/files` to see if there are any PDF files located there (if you are working on your local machine or on another remote server you can instead move to e.g. the directory `/tmp` or `/`). 
 
 ```bash
-[mtop@albiorix ~]$ cd /usr/local/files/
+[mtop@albiorix ~]$ cd /nobackup/data18/Assembly_exercise/files/
 [mtop@albiorix files]$ 
 ```
 
 Notice how the prompt (`[mtop@albiorix ~]$`) changed to indicate that you moved from your home directory `~` to a directory called `files`. Now, search for PDF files like this:
 
 ```bash
-[mtop@albiorix files]$ find -name *.pdf
-./Albiorix/Using_Albiorix_v.3.pdf
-./species_trees_phylogenetics/Edwards_material/Proofs_Castillo_etal_BEST_Knowles_book.pdf
-./species_trees_phylogenetics/Edwards_material/Using_Albiorix_v.2.pdf
-./species_trees_phylogenetics/Edwards_material/Edwards_species_tree_labs_2014.pdf
-./species_trees_phylogenetics/Polyploidy.pdf
-./species_trees_phylogenetics/Degnan_material/DegnanHybrid.pdf
-./species_trees_phylogenetics/Degnan_material/DegnanPopStructure.pdf
-./species_trees_phylogenetics/Sagitov.pdf
-./species_trees_phylogenetics/DISSECT/MSCSD.pdf
-./species_trees_phylogenetics/DISSECT/DISSECT_tutorial.pdf
-./species_trees_phylogenetics/DISSECT/Oxelman2014.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/oMHpiwkZf2lYAi1xbcUrEjpDtyRPp7_legend.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/280ZPmBAfOXPxfgoLDymAZU74p17Cb.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/nRCHSnqqqIXTZDWQlpRhuWHEfphjSq.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/PkgLOci6JrOxcKggjzebXyrrWfE8aR_legend.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/9hZk4E7fqd7mjryMjGoXkW7ju2DzIL.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/0TFaGMEZ14PpufbOpX4LpgtL1WFNaT_legend.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/yIrD4s6d2iuWlIMF5x50SKZbrQD1c1_legend.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/8DiJXXgTnQhEO8lbnEcTF7OfRz5d4U.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/ieM2igrfMQndi9anoPhpBT155Kheaw_legend.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/uNMBfZN00jWRJJBZnHTazIWpiGsufR_legend.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/oiKz5tDx4qix9hqppOiYIo2lBF1IDi_legend.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/rlDUdJ9OHZCwWg0QrCA4UzmKOI47tO.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/sot54ZOKZ8EJ4eIOA480lMGl2qr5f5_legend.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/z4MgL00dt1PkItiNz07rrG1xfzz6wl.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/JONXjtpqkkWf0uZdizMajkq06g07cL.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/pNh9HyiibMaWlHOzfK7QnmY2BXZ9n3.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/7IYRj6MR56qnG0c9KROJKupdtZlilC_legend.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/PHWpfrj9C7FpTULRZpHcKxdURmXZsN.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/TfAGdjXzIu62Sz1idOzPnkNgoyyPjE.pdf
-./qiime/5_taxa/taxa_summary_plots/charts/DAYRtL7j0L40hjjr6jGnwfRE1yGFYG_legend.pdf
+[mtop@albiorix files]$ find -name '*.pdf'
+./supplementary_material_bbz058.pdf
+./jpy.12975.pdf
+./AllPaths-LG_Manual.pdf
 ```
 
-Note how we used the string `*.pdf` to indicate "files of any name that end with .pdf". The character \* is a [wildcard character](https://en.wikipedia.org/wiki/Wildcard_character) that here represents "any number of any type of character". Each line contains the path to a PDF files in this directory (or a subdirectory). Also note that each path begins with the character `.`. This character has a special meaning in Unix, where it represents the current working directory (e.g. `/usr/local/files`). 
+Note how we used the string `*.pdf` to indicate "files of any name that end with .pdf". The character \* is a [wildcard character](https://en.wikipedia.org/wiki/Wildcard_character) that here represents "any number of any type of character". Each line contains the path to a PDF files in this directory (or a subdirectory). Also note that each path begins with the character `.`. This character has a special meaning in Unix, where it represents the current working directory (e.g. `/nobackup/data18/Assembly_exercise/files`). 
 
 You can have a look at one of the files like this:
 
 ```bash
-[mtop@albiorix files]$ xdg-open Albiorix/Using_Albiorix_v.3.pdf
+[mtop@albiorix files]$ xdg-open AllPaths-LG_Manual.pdf
 ```
  
-In bioinformatics you'll often create very many, and very large files. These files may cause problems by filling up your filesystem and increasing your backup costs, so it is a good idea to keep an eye on them so that you can compress them or simply remove them after an analysis is finished. You can find files that are larger then, say, 100M like this:
+In bioinformatics you'll often create very many, and very large files. These files may cause problems by filling up your filesystem and increasing your backup costs, so it is a good idea to keep an eye on them so that you can compress them or simply remove them after an analysis is finished. You can find files that are larger then, say, 10M like this:
 
 ```bash
-[mtop@albiorix files]$ find -size +100M
-./outlier_practical/salto_RAD.tgz
-./step2_done.zip
-./MothurDBs/silva.bacteria/silva.bacteria.pcr.fasta
-./MothurDBs/silva.bacteria/silva.bacteria.fasta
-./qiime/3_split_libraries/seqs.qual
-./qiime/3_split_libraries/seqs.fna
-./qiime/0_raw_data/OSDJUNDec2012_R1.fastq.gz
-./qiime/0_raw_data/OSDJUNDec2012_R2.fastq.gz
-./qiime/0_raw_data/OSDJUNDec2012_bar.fastq.gz
-./qiime/1_fastq-join_joined/fastqjoin.un1.fastq
-./qiime/1_fastq-join_joined/fastqjoin.join.fastq
-./qiime/1_fastq-join_joined/fastqjoin.join_barcodes.fastq
-./qiime/1_fastq-join_joined/fastqjoin.un2.fastq
-./sample_files_scripts.zip
+[mtop@albiorix files]$ find -size +10M
+./jpy.12975.pdf
 [mtop@albiorix files]$ 
 ```
 
