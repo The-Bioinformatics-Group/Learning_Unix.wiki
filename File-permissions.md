@@ -30,7 +30,7 @@ OK, so we (category "everyone else") have rights to read this file but not chang
 
 ```bash
 [mtop@albiorix ~]$ ls -l /usr/local/bin/vim 
--rwxr-xr-x 1 root root 2137360 Sep  2 13:28 /usr/local/bin/vim
+-rwxr-xr-x 1 root root 2137360 Sep  2 13:28 /usr/bin/vim
 [mtop@albiorix ~]$ 
 ```
 
