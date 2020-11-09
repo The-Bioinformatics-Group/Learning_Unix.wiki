@@ -31,4 +31,4 @@ Step one - get rid of the quality score and “+” lines in the fastq files (Hi
 
 Step two - insert the character `>` at the beginning of the identifier lines. Finding and replacing in the bash shell can be done using the `sed` command. The syntax for this command is as follows: 
 
-`sed –i ‘s/TEXT_TO_BE_REPLACED/REPLACEMENT_TEXT/g’ FILENAME`
+`sed -i 's/TEXT_TO_BE_REPLACED/REPLACEMENT_TEXT/g' FILENAME`
