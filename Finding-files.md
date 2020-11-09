@@ -84,12 +84,9 @@ You can read more about the find command [here](https://www.linux.com/training-t
 The find command can sometimes be a bit slow, for example if you are searching directories with lots of files. There is a (sometimes) faster way of finding files called `locate`. The computer will on a regular basis go over all the files on the system and store their location in a database. Searching this database is much faster then searching the whole filesystem for a particular file. Here we try to locate a file called "beagle_optimiser":
 
 ```bash
-[mtop@albiorix files]$ locate beagle_optimiser
-/state/partition1/home/local/bin/beagle_optimiser
-/state/partition1/home/local/git/beagle_optimiser
-/state/partition1/home/local/git/beagle_optimiser/.git
-/state/partition1/home/local/git/beagle_optimiser/README
-/state/partition1/home/local/git/beagle_optimiser/beagle_optimiser
+[mtop@albiorix files]$ locate bamboozle
+/export/home/local/modulefiles/NGS/bamboozle
+/export/home/local/modulefiles/NGS/bamboozle/v1.1
 [mtop@albiorix files]$
 ```
 
