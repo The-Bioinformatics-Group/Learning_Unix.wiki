@@ -46,13 +46,17 @@ echo "Number of sequences: " $COUNT
 echo "Sequence length: " $LENGTH
 ``` 
 
-There is a fastq file named "seq.fastq" in `/usr/local/files/course` (on Albiorix) or `/tmp/course` (on rudy) that you can copy to your home directory and use as an input file.
+You can use `FR32_ATCACG_before.fastq` or `FR82_GGCTAC_after.fastq` from [More bash exercises with fastq files](https://github.com/The-Bioinformatics-Group/Learning_Unix/wiki/More-bash-exercises-with-fastq-files) as an input file.
 
 ```bash
-[mtop@albiorix ~]$ ./fastq_stats.sh seq.fastq 
-Filename:  seq.fastq
-Number of sequences:  2500
-Sequence length:  127
+[mtop@albiorix ~]$ ./fastq_stats.sh FR32_ATCACG_before.fastq 
+Filename:  FR32_ATCACG_before.fastq
+Number of sequences:  200000
+Sequence length:  52
+[mtop@albiorix ~]$ ./fastq_stats.sh FR82_GGCTAC_after.fastq
+Filename:  FR82_GGCTAC_after.fastq
+Number of sequences:  200000
+Sequence length:  52
 [mtop@albiorix ~]$ 
 ```
 
