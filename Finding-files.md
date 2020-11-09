@@ -51,7 +51,6 @@ Notice how the prompt (`[mtop@albiorix ~]$`) changed to indicate that you moved 
 ```bash
 [mtop@albiorix files]$ find -name '*.pdf'
 ./supplementary_material_bbz058.pdf
-./jpy.12975.pdf
 ./AllPaths-LG_Manual.pdf
 ```
 
@@ -63,11 +62,11 @@ You can have a look at one of the files like this:
 [mtop@albiorix files]$ xdg-open AllPaths-LG_Manual.pdf
 ```
  
-In bioinformatics you'll often create very many, and very large files. These files may cause problems by filling up your filesystem and increasing your backup costs, so it is a good idea to keep an eye on them so that you can compress them or simply remove them after an analysis is finished. You can find files that are larger then, say, 10M like this:
+In bioinformatics you'll often create very many, and very large files. These files may cause problems by filling up your filesystem and increasing your backup costs, so it is a good idea to keep an eye on them so that you can compress them or simply remove them after an analysis is finished. You can find files that are larger then, say, 1M like this:
 
 ```bash
-[mtop@albiorix files]$ find -size +10M
-./jpy.12975.pdf
+[mtop@albiorix files]$ find -size +1M
+./supplementary_material_bbz058.pdf
 [mtop@albiorix files]$ 
 ```
 
