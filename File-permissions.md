@@ -29,8 +29,8 @@ The weird looking permission string holds the following information:
 OK, so we (category "everyone else") have rights to read this file but not change/write to it. Let's have a look at one more file. This time we'll look at a binary (program) file:
 
 ```bash
-[mtop@albiorix ~]$ ls -l /usr/bin/vim 
--rwxr-xr-x 1 root root 2137360 Sep  2 13:28 /usr/bin/vim
+[mtop@albiorix ~]$ ls -l /usr/bin/vi 
+-rwxr-xr-x 1 root root 2137360 Sep  2 13:28 /usr/bin/vi
 [mtop@albiorix ~]$ 
 ```
 
