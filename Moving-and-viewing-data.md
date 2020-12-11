@@ -10,11 +10,16 @@ where `<Copy-program>` is the name of the program used for copying the data (e.g
 
 This is the standard command for copying files from one part of a filesystem to another. It uses the same syntax as described above where the first option is the name of the file that should be copied (possibly including the full or relative path) and the second option is the location to copy the file to. 
 
+```bash
+[mtop@albiorix files] cp /etc/hostname .
+```
+IN the example above, the `source` is the file `/etc/hostname` and the `destination` is your current working directory, here represented by the shortcut `.`.
+
 # wget
 Downloading data from the web can be done using several different programs. The most common method is to direct a regular web browser to a [URL](https://en.wikipedia.org/wiki/Uniform_Resource_Locator) - from there, the download either starts automatically, or you have to save the content displayed manually. This can sometimes be a complicated procedure and a simpler method is to use the `wget` program, which will download the file to your working directory in a single step. Here is an example:
 
 ```bash
-[mtop@albiorix files]$ wget --no-check-certificate https://raw.githubusercontent.com/DeWitP/Bioinformatic_Pipelines/master/sequences.fasta
+[mtop@albiorix files]$ wget https://github.com/mtop/speciesgeocoder/archive/1.1.0.tar.gz
 ```
 
 You can view the file size of the downloaded file with the following command:
@@ -27,6 +32,7 @@ You can view the file size of the downloaded file with the following command:
 # tar and gzip
 The file you have just downloaded has the suffix `tar.gz` which indicates that it is a tar-file (basically several files bundled together in a singel file) that is compressed with `gzip`. To uncompress and extract the files from this tar-file, use the following command:
 
+```bash
 [mtop@albiorix files]$ tar -zxvf 1.1.0.tar.gz
 speciesgeocoder-1.1.0/
 speciesgeocoder-1.1.0/.gitignore
