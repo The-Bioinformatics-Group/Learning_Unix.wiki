@@ -85,7 +85,7 @@ We can now explore the content of `speciesgeocoder-1.1.0` and for example look a
 # Exercise
 
 1. Create a new directory called `unix_exercise` (note that it is bad practice to use "whitespace" in file- or directory names, instead, use the "_" character).
-1. Use the command `head` and extract the first 1000 lines from the file `speciesgeocoder-1.1.0/example_data/gbif_Ivesia_localities.txt`. Redirect the output from `head` to a new file and store it in `unix_exercise`.
+1. Use the command `head` and extract the first 1000 lines from the file `speciesgeocoder-1.1.0/example_data/gbif_Ivesia_localities.txt`. Redirect the output from `head` to a new file called `1000k_ivesia.txt` in `unix_exercise`.
 1. Inside the `unix_exercise` directory, create a text file called `README.txt` (make sure you name it exactly like this with all capitalised letters) using the command `touch`.
 1. Open the file `README.txt` in JupyterHub by double-clicking on it. Add the following information:
 * Your name
