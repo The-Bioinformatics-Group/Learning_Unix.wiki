@@ -118,7 +118,7 @@ drwxr-xr-x 2 mtop diatom 4096 Dec  7 09:15 data
 -rw-r--r-- 1 mtop diatom    0 Dec  7 09:12 new.txt
 ```
 
-Directories that contains files or other directories can not be removed using `rmdir`. Instead the command `rm` with the options `-r` (recursively remove) has to be used.
+Directories that contains files or other directories can not be removed using `rmdir`. Instead the command `rm` with the options `-r` (recursively remove) has to be used. Always be careful when removing files, and make sure you are not accidentally removing data you want to keep.
 
 ```bash
 [mtop@albiorix course]$ rm -r data/
