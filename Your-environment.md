@@ -24,14 +24,14 @@ Here we see, for example, that my username is `mtop` and the computer I'm loged 
 [mtop@albiorix ~]$
 ```
 
+`SHELL` is the name of the environmental variable, and `$SHELL` represents the value of that variable. Try for example to type `echo SHELL` and see what happens.
+
 An alternative way of finding information about your environment is with this command:
 ```bash
 [mtop@albiorix ~]$ env | grep "PYTHONPATH"
 PYTHONPATH=/opt/app-root/src/.local/lib/python3.8/site-packages
 [mtop@albiorix ~]$
 ```
-
-`SHELL` is the name of the environmental variable, and `$SHELL` represents the value of that variable. Try for example to type `echo SHELL` and see what happens.
 
 Now we know how to view our environmental variables and the next step is to add new ones. Let's say we want to store the current time and date in a variable so that we can use it later. We can call the variable `NOW` but first let's make sure it does not already exist:
 
