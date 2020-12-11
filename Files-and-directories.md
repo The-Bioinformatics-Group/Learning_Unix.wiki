@@ -13,7 +13,7 @@ bin  Desktop  ncbi
 [mtop@albiorix ~]$
 ````
 
-It can be a little difficult to view the information in this format, and e.g. the difference between files a directories can be hard to see. To make the viewing easier, ad the option `-l` to the command above.
+It can be a little difficult to view the information in this format, and e.g. the difference between files a directories can be hard to see. To make the viewing easier, add the option `-l` to the command above.
 
 ```bash
 [mtop@albiorix ~]$ ls -l
