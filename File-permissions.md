@@ -10,7 +10,7 @@ The first part of the output (`-rw-r--r--`) indicates the permissions for this f
 
 The weird looking permission string holds the following information:
 
-* This is a regular file (first character is "-")
+* This is a regular file (first character is "-", a "d" would indicate a `directory`)
 
     **-** rw-r--r-- 
 
