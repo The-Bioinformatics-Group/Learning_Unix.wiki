@@ -4,7 +4,7 @@ Many programs for copying files use the following syntax:
 
 `<Copy-program> <source> <destination>`
 
-where `<Copy-program>` is the name of the program used for copying the data (e.g. `cp`, `scp`, `wget` or `rsync`), `<source>` is the file that should be copied, and `<destination>` is where the data should be copied to. 
+where `<Copy-program>` is the name of the program used for copying the data (e.g. `cp`, `scp` or `rsync`), `<source>` is the file that should be copied, and `<destination>` is where the data should be copied to. 
 
 # cp
 
