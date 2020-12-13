@@ -6,7 +6,7 @@ Not all files are created equal. Some are more important then others and needs t
 [mtop@albiorix ~]$ 
 ```
 
-The first part of the output (`-rw-r--r-- 1`) indicates the permissions for this file. The output also tells us that the file is owned by the user "root" (first occurrence of "root" in the output) and the group "root" (second occurrence)
+The first part of the output (`-rw-r--r--`) indicates the permissions for this file. The output also tells us that the file is owned by the user "root" (first occurrence of "root" in the output) and the group "root" (second occurrence)
 
 The weird looking permission string holds the following information:
 
