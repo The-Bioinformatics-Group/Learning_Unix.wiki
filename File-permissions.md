@@ -18,7 +18,7 @@ The weird looking permission string holds the following information:
 
     \- **rw-** r--r-- 
 
-* The group root has **r**ead permissions (characters 5-7)
+* The group "root" has **r**ead permissions (characters 5-7)
 
     -rw- **r--** r-- 
 
