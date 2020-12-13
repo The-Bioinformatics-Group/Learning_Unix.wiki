@@ -13,7 +13,7 @@ This is the standard command for copying files from one part of a filesystem to 
 ```bash
 [mtop@albiorix files] cp /etc/hostname .
 ```
-IN the example above, the `source` is the file `/etc/hostname` and the `destination` is your current working directory, here represented by the shortcut `.`.
+In the example above, the `source` is the file `/etc/hostname` and the `destination` is your current working directory, here represented by the shortcut `.`.
 
 # wget
 Downloading data from the web can be done using several different programs. The most common method is to direct a regular web browser to a [URL](https://en.wikipedia.org/wiki/Uniform_Resource_Locator) - from there, the download either starts automatically, or you have to save the content displayed manually. This can sometimes be a complicated procedure and a simpler method is to use the `wget` program, which will download the file to your working directory in a single step. Here is an example:
