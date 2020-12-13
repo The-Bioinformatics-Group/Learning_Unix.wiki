@@ -71,8 +71,6 @@ We can in a similar way add (`+`) or remove (`-`) the `r`, `w` and `x` permissio
 [mtop@albiorix ~]$
 ```
 
-Take some time to play around with the `chmod` command before you continue.
-
 With an executable `hello_world.sh` script we can now add some code to the file and use it as a program, also called and "executable".
 
 ```bash
@@ -84,3 +82,5 @@ With an executable `hello_world.sh` script we can now add some code to the file 
 ```bash
 [mtop@albiorix ~]$ ./hello_world.sh
 ```
+
+Take some time to play around with the `chmod` command before you continue.
